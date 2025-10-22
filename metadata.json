@@ -1,0 +1,5 @@
+{
+  "name": "Where in the world is Carmine Alterego?",
+  "description": "A single-player geography trivia game where users guess a hidden global location based on three progressively easier image-based clues. The game features a scoring system and a 'Google Earth' style reveal for each location.",
+  "requestFramePermissions": []
+}
